@@ -17,21 +17,21 @@
       <div class="row">
         <div class="col-sm-4"> <!-- scrollReveal sr-scaleUp sr-ease-in-out-back -->
           <div class="box-with-icon text-center">
-            <i class="fa fa-cube"></i>   
+            <i class="fa fa-cube fa-4x"></i>    
             <h3 class="bwi-title">?TID_TITLE_CLAIM-ARCHITECTURE?</h3>
             <p>?TID_TEXT_CLAIM-ARCHITECTURE?</p>
           </div>
         </div>
         <div class="col-sm-4"> <!-- scrollReveal sr-scaleUp sr-ease-in-out-back -->
           <div class="box-with-icon text-center">
-            <i class="fa fa-database"></i>
+            <i class="fa fa-database fa-4x"></i>
             <h3 class="bwi-title">?TID_TITLE_CLAIM-CRUD?</h3>
             <p>?TID_TEXT_CLAIM-CRUD?</p>
           </div>
         </div>
         <div class="col-sm-4"> <!-- scrollReveal sr-scaleUp sr-ease-in-out-back -->
           <div class="box-with-icon text-center">
-            <i class="fa fa-check-square"></i>
+            <i class="fa fa-check-square fa-4x"></i>
             <h3 class="bwi-title">?TID_TITLE_CLAIM-TDD?</h3>
             <p>?TID_TEXT_CLAIM-TDD?</p>
           </div>
@@ -40,21 +40,21 @@
       <div class="row">
         <div class="col-sm-4"> <!-- scrollReveal sr-scaleUp sr-ease-in-out-back -->
           <div class="box-with-icon text-center">
-            <i class="fa fa-bolt"></i>
+            <i class="fa fa-bolt fa-4x"></i>
             <h3 class="bwi-title">?TID_TITLE_CLAIM-NOTYAPF?</h3>
             <p>?TID_TEXT_CLAIM-NOTYAPF?</p>
           </div>
         </div>
         <div class="col-sm-4"> <!-- scrollReveal sr-scaleUp sr-ease-in-out-back -->
           <div class="box-with-icon text-center">
-            <i class="fa fa-group"></i>
+            <i class="fa fa-users fa-4x"></i>
             <h3 class="bwi-title">?TID_TITLE_CLAIM-TEAM?</h3>
             <p>?TID_TEXT_CLAIM-TEAM?</p>
           </div>
         </div>
         <div class="col-sm-4"> <!-- scrollReveal sr-scaleUp sr-ease-in-out-back -->
           <div class="box-with-icon text-center">
-            <i class="fa fa-shield"></i>
+            <i class="fa fa-shield fa-4x"></i>
             <h3 class="bwi-title">?TID_TITLE_CLAIM-SECURITY?</h3>
             <p>?TID_TEXT_CLAIM-SECURITY?</p>
           </div>
